@@ -3019,6 +3019,65 @@
   "status": "active",
   "type": "ltd"
  },
+ "00156663": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "22 Ganton Street, London, W1F 7FD, England",
+  "ceased": null,
+  "created": "1919-07-03",
+  "found": true,
+  "name": "HELICAL PLC",
+  "number": "00156663",
+  "officers": [
+   {
+    "name": "GAVIN, Eleanor Jane",
+    "role": "secretary",
+    "since": "2025-04-01"
+   },
+   {
+    "name": "ALDRIDGE, Amanda Jane",
+    "role": "director",
+    "since": "2024-04-01"
+   },
+   {
+    "name": "BONNING SNOOK, Matthew Charles",
+    "role": "director",
+    "since": "2007-08-01"
+   },
+   {
+    "name": "FOWLDS, Robert Turner",
+    "role": "director",
+    "since": "2024-02-08"
+   },
+   {
+    "name": "MAIR, Susan Jane",
+    "role": "director",
+    "since": "2019-06-05"
+   },
+   {
+    "name": "MALONE, Martina Marianne Elisabeth",
+    "role": "director",
+    "since": "2025-09-01"
+   },
+   {
+    "name": "MOSS, James Richard",
+    "role": "director",
+    "since": "2025-04-01"
+   }
+  ],
+  "owners": [],
+  "payers": [
+   "Helical Plc"
+  ],
+  "sic": [
+   "41100",
+   "64306",
+   "68100",
+   "68209"
+  ],
+  "status": "active",
+  "type": "plc"
+ },
  "00169816": {
   "_fetched": "2026-11-24",
   "found": false,
@@ -3298,6 +3357,55 @@
   ],
   "sic": [
    "58130"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
+ "00248609": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "25 Bank Street, Canary Wharf, London, E14 5JP",
+  "ceased": null,
+  "created": "1930-06-06",
+  "found": true,
+  "name": "J.P. MORGAN LIMITED",
+  "number": "00248609",
+  "officers": [
+   {
+    "name": "J.P. MORGAN SECRETARIES (UK) LIMITED",
+    "role": "corporate-secretary",
+    "since": "2003-01-20"
+   },
+   {
+    "name": "BALLINGER, Jennifer Margaret",
+    "role": "director",
+    "since": "2022-12-01"
+   },
+   {
+    "name": "LYSAGHT, Dwayne",
+    "role": "director",
+    "since": "2020-09-02"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "ownership of shares 75 to 100 percent",
+     "voting rights 75 to 100 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "corporate entity",
+    "name": "J.P. Morgan Capital Holdings Limited",
+    "number": "03871969",
+    "owners": [],
+    "since": "2017-06-13"
+   }
+  ],
+  "payers": [
+   "J.P. Morgan"
+  ],
+  "sic": [
+   "64209"
   ],
   "status": "active",
   "type": "ltd"
@@ -8594,6 +8702,117 @@
   "status": "active",
   "type": "ltd"
  },
+ "01119804": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "Cannongate House 2nd Floor, 62-64 Cannon Street, London, EC4N 6AE, England",
+  "ceased": null,
+  "created": "1973-06-25",
+  "found": true,
+  "name": "THE UK OFFSHORE ENERGIES ASSOCIATION LIMITED",
+  "number": "01119804",
+  "officers": [
+   {
+    "name": "ELGIE, Graham",
+    "role": "secretary",
+    "since": "2011-12-01"
+   },
+   {
+    "name": "BARR, Scott",
+    "role": "director",
+    "since": "2023-09-13"
+   },
+   {
+    "name": "COX, Christopher Martin",
+    "role": "director",
+    "since": "2025-09-17"
+   },
+   {
+    "name": "DAVIES, Graeme",
+    "role": "director",
+    "since": "2026-11-11"
+   },
+   {
+    "name": "FRACHON, Diane Francoise Agnes",
+    "role": "director",
+    "since": "2025-02-05"
+   },
+   {
+    "name": "HUTCHISON, Alexander Burnett",
+    "role": "director",
+    "since": "2026-03-11"
+   },
+   {
+    "name": "MACLEOD, Barry John",
+    "role": "director",
+    "since": "2025-02-05"
+   },
+   {
+    "name": "MCCULLOCH, Neil James",
+    "role": "director",
+    "since": "2026-01-01"
+   },
+   {
+    "name": "MILTON, Philip Stephen",
+    "role": "director",
+    "since": "2024-03-13"
+   },
+   {
+    "name": "MOORE, Sarah Robyn",
+    "role": "director",
+    "since": "2023-02-08"
+   },
+   {
+    "name": "MORGAN, Nathan Paul",
+    "role": "director",
+    "since": "2025-02-05"
+   },
+   {
+    "name": "NICOL, Stephen James",
+    "role": "director",
+    "since": "2024-03-13"
+   },
+   {
+    "name": "PAYER, Nicolas",
+    "role": "director",
+    "since": "2023-02-08"
+   },
+   {
+    "name": "PEARSON, John Graham",
+    "role": "director",
+    "since": "2022-01-01"
+   },
+   {
+    "name": "REITER, Doris Friederike",
+    "role": "director",
+    "since": "2022-03-16"
+   },
+   {
+    "name": "SUTHERLAND, Stuart",
+    "role": "director",
+    "since": "2026-03-11"
+   },
+   {
+    "name": "VASQUES, Luciano Maria",
+    "role": "director",
+    "since": "2025-02-05"
+   },
+   {
+    "name": "WHITEHOUSE, David Benjamin",
+    "role": "director",
+    "since": "2023-01-01"
+   }
+  ],
+  "owners": [],
+  "payers": [
+   "Offshore Energies UK"
+  ],
+  "sic": [
+   "94120"
+  ],
+  "status": "active",
+  "type": "private-limited-guarant-nsc"
+ },
  "01132389": {
   "_fetched": "2026-10-28",
   "address": "Unit 4/4a, Tileyard Studios, Tileyard Road, London, N7 9AH, England",
@@ -13108,6 +13327,67 @@
   "status": "active",
   "type": "ltd"
  },
+ "01970570": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "The Old Locomotive Shed, Bridge Road Horsehay, Telford, TF4 2NF",
+  "ceased": null,
+  "created": "1985-12-12",
+  "found": true,
+  "name": "TELFORD HORSEHAY STEAM TRUST COMPANY LIMITED",
+  "number": "01970570",
+  "officers": [
+   {
+    "name": "WHITEHOUSE, Wayne Anthony Thomas",
+    "role": "secretary",
+    "since": "2025-07-17"
+   },
+   {
+    "name": "DAVIES, Andrew",
+    "role": "director",
+    "since": "2026-03-27"
+   },
+   {
+    "name": "HOPKINSON, Ben James",
+    "role": "director",
+    "since": "2026-03-27"
+   },
+   {
+    "name": "OWEN, Richard Alan",
+    "role": "director",
+    "since": "2023-03-31"
+   },
+   {
+    "name": "OWEN, Shaun Patrick",
+    "role": "director",
+    "since": "2021-02-26"
+   },
+   {
+    "name": "WHITEHEAD, Christopher Dennis",
+    "role": "director",
+    "since": "2011-04-24"
+   },
+   {
+    "name": "WHITEHOUSE, Wayne Anthony Thomas",
+    "role": "director",
+    "since": "2025-07-17"
+   },
+   {
+    "name": "WOODLAND, Joshua James",
+    "role": "director",
+    "since": "2025-07-17"
+   }
+  ],
+  "owners": [],
+  "payers": [
+   "Telford Horsehay Steam Trust Company Limited"
+  ],
+  "sic": [
+   "91030"
+  ],
+  "status": "active",
+  "type": "private-limited-guarant-nsc"
+ },
  "01978621": {
   "_chain": true,
   "_fetched": "2026-11-03",
@@ -16642,6 +16922,78 @@
   ],
   "status": "active",
   "type": "ltd"
+ },
+ "02681599": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "Second Floor 289 Green Lanes, Palmers Green, London, N13 4XS",
+  "ceased": null,
+  "created": "1992-01-28",
+  "found": true,
+  "name": "CANADA-UNITED KINGDOM COUNCIL",
+  "number": "02681599",
+  "officers": [
+   {
+    "name": "BURNS, Andrew, Sir",
+    "role": "director",
+    "since": "2004-01-20"
+   },
+   {
+    "name": "CARY, Anthony Joyce",
+    "role": "director",
+    "since": "2011-10-25"
+   },
+   {
+    "name": "FAITHFULL, Timothy William",
+    "role": "director",
+    "since": "2005-06-28"
+   },
+   {
+    "name": "MACLEAN, Nicolas",
+    "role": "director",
+    "since": "2007-02-13"
+   },
+   {
+    "name": "MCCULLOCH, Tony Kieron, Dr",
+    "role": "director",
+    "since": "2014-02-18"
+   },
+   {
+    "name": "NIGHTINGALE, Thomas",
+    "role": "director",
+    "since": "2024-03-01"
+   },
+   {
+    "name": "NORTON, Michael James, Professor",
+    "role": "director",
+    "since": "2016-06-21"
+   },
+   {
+    "name": "PEACOCK, Philip John",
+    "role": "director",
+    "since": "1998-04-28"
+   },
+   {
+    "name": "SCHWARTZ, Margo Ellen",
+    "role": "director",
+    "since": "2023-09-14"
+   },
+   {
+    "name": "SMITH, Alan, Dr",
+    "role": "director",
+    "since": "2016-06-19"
+   }
+  ],
+  "owners": [],
+  "payers": [
+   "Canada-United Kingdom Council"
+  ],
+  "sic": [
+   "84110",
+   "84210"
+  ],
+  "status": "active",
+  "type": "private-limited-guarant-nsc-limited-exemption"
  },
  "02693163": {
   "_chain": true,
@@ -24440,6 +24792,42 @@
   "status": "active",
   "type": "private-limited-guarant-nsc"
  },
+ "04032536": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "45 Westminster Bridge Road, London, SE1 7JB",
+  "ceased": null,
+  "created": "2000-07-07",
+  "found": true,
+  "name": "PEABODY LAND LIMITED",
+  "number": "04032536",
+  "officers": [
+   {
+    "name": "WYKES, Louise",
+    "role": "secretary",
+    "since": "2025-11-29"
+   },
+   {
+    "name": "BOLWELL, Matthew",
+    "role": "director",
+    "since": "2024-11-30"
+   },
+   {
+    "name": "LEWIS, John Michael",
+    "role": "director",
+    "since": "2025-05-09"
+   }
+  ],
+  "owners": [],
+  "payers": [
+   "Peabody"
+  ],
+  "sic": [
+   "68100"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
  "04038368": {
   "_chain": true,
   "_fetched": "2026-10-29",
@@ -29291,6 +29679,102 @@
   ],
   "sic": [
    "82990"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
+ "05495085": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "L4a, 4th Floor, Mill 3 The Business Park, Pleasley Vale, Mansfield, NG19 8RL, England",
+  "ceased": null,
+  "created": "2005-06-29",
+  "found": true,
+  "name": "NAPIT SERVICES LIMITED",
+  "number": "05495085",
+  "officers": [
+   {
+    "name": "LOWE, Sarah Julie",
+    "role": "secretary",
+    "since": "2023-01-12"
+   },
+   {
+    "name": "ANDREWS, Michael Idris",
+    "role": "director",
+    "since": "2013-12-20"
+   },
+   {
+    "name": "LOWE, Sarah Julie",
+    "role": "director",
+    "since": "2024-07-01"
+   },
+   {
+    "name": "MELTON, Stephen John",
+    "role": "director",
+    "since": "2024-07-01"
+   },
+   {
+    "name": "RHODES, Lee James",
+    "role": "director",
+    "since": "2025-06-09"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "ownership of shares 75 to 100 percent",
+     "voting rights 75 to 100 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "corporate entity",
+    "name": "Napit Holdings Limited",
+    "number": "08695446",
+    "owners": [
+     {
+      "control": [
+       "ownership of shares 75 to 100 percent",
+       "voting rights 75 to 100 percent",
+       "right to appoint and remove directors"
+      ],
+      "kind": "corporate entity",
+      "name": "Nap Bidco Limited",
+      "number": "13998783",
+      "owners": [
+       {
+        "control": [
+         "ownership of shares 75 to 100 percent",
+         "voting rights 75 to 100 percent",
+         "right to appoint and remove directors"
+        ],
+        "kind": "corporate entity",
+        "name": "Nap Topco Limited",
+        "number": "13995646",
+        "owners": [
+         {
+          "control": [
+           "ownership of shares 75 to 100 percent",
+           "voting rights 50 to 75 percent"
+          ],
+          "kind": "corporate entity",
+          "name": "Phenna Group Holdings Limited",
+          "number": "11924669",
+          "since": "2022-03-22"
+         }
+        ],
+        "since": "2022-03-23"
+       }
+      ],
+      "since": "2022-04-26"
+     }
+    ],
+    "since": "2022-04-20"
+   }
+  ],
+  "payers": [
+   "NAPIT Services Limited"
+  ],
+  "sic": [
+   "82110"
   ],
   "status": "active",
   "type": "ltd"
@@ -40636,6 +41120,68 @@
   "status": "active",
   "type": "private-limited-guarant-nsc-limited-exemption"
  },
+ "09260561": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "Unit 2a Comet Studios De Havilland Court, Penn Street, Amersham, HP7 0PX, England",
+  "ceased": null,
+  "created": "2014-10-13",
+  "found": true,
+  "name": "OTIUM SERVICES AND FACILITIES LIMITED",
+  "number": "09260561",
+  "officers": [
+   {
+    "name": "FIFIELD, Thomas Joseph",
+    "role": "director",
+    "since": "2022-08-22"
+   },
+   {
+    "name": "RAFFERTY, Paul Ronald",
+    "role": "director",
+    "since": "2022-04-27"
+   },
+   {
+    "name": "ROBERTSON, Mark",
+    "role": "director",
+    "since": "2022-04-27"
+   },
+   {
+    "name": "SPENCE, Robert Lunn",
+    "role": "director",
+    "since": "2015-10-16"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "ownership of shares 25 to 50 percent",
+     "voting rights 25 to 50 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "individual",
+    "name": "Mr Robert Lunn Spence",
+    "since": "2024-07-02"
+   },
+   {
+    "control": [
+     "ownership of shares 25 to 50 percent",
+     "voting rights 25 to 50 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "individual",
+    "name": "Mr Paul Ronald Rafferty",
+    "since": "2022-04-27"
+   }
+  ],
+  "payers": [
+   "Otium Services and Facilities Limited"
+  ],
+  "sic": [
+   "81210"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
  "09277495": {
   "_chain": true,
   "_fetched": "2026-10-29",
@@ -41361,6 +41907,97 @@
   ],
   "sic": [
    "32500"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
+ "09591953": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "Grant Way, Isleworth, TW7 5QD, United Kingdom",
+  "ceased": null,
+  "created": "2015-05-14",
+  "found": true,
+  "name": "SKY NEWS LIMITED",
+  "number": "09591953",
+  "officers": [
+   {
+    "name": "SKY CORPORATE SECRETARY LIMITED",
+    "role": "corporate-secretary",
+    "since": "2019-06-05"
+   },
+   {
+    "name": "MCNEIL, Roderick Gregor",
+    "role": "director",
+    "since": "2024-06-28"
+   },
+   {
+    "name": "NICHOLLS, Robert",
+    "role": "director",
+    "since": "2021-11-25"
+   },
+   {
+    "name": "WEDLOCK, Paul",
+    "role": "director",
+    "since": "2021-11-25"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "ownership of shares 75 to 100 percent",
+     "voting rights 75 to 100 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "corporate entity",
+    "name": "Sky Uk Limited",
+    "number": "02906991",
+    "owners": [
+     {
+      "control": [
+       "ownership of shares 75 to 100 percent",
+       "voting rights 75 to 100 percent",
+       "right to appoint and remove directors"
+      ],
+      "kind": "corporate entity",
+      "name": "Sky Limited",
+      "number": "02247735",
+      "owners": [
+       {
+        "control": [
+         "ownership of shares 75 to 100 percent",
+         "voting rights 75 to 100 percent",
+         "right to appoint and remove directors"
+        ],
+        "kind": "corporate entity",
+        "name": "Sky New Media Ventures Limited",
+        "number": "03879726",
+        "owners": [
+         {
+          "control": [
+           "ownership of shares 75 to 100 percent",
+           "voting rights 75 to 100 percent",
+           "right to appoint and remove directors"
+          ],
+          "kind": "corporate entity",
+          "name": "Comcast Corporation",
+          "since": "2024-10-09"
+         }
+        ],
+        "since": "2024-10-03"
+       }
+      ],
+      "since": "2016-04-06"
+     }
+    ],
+    "since": "2016-04-06"
+   }
+  ],
+  "payers": [
+   "Sky News Ltd"
+  ],
+  "sic": [
+   "59133"
   ],
   "status": "active",
   "type": "ltd"
@@ -47820,7 +48457,7 @@
    }
   ],
   "payers": [
-   "OneCross Partners Ltd"
+   "Onecross Partners Ltd"
   ],
   "sic": [
    "82990"
@@ -53019,6 +53656,7 @@
   "owners": [],
   "payers": [
    "Alliance to End Malnutrition and Hunger Limited",
+   "Alliance to End Malnutrition and Hunger Limited (known as United Against Malnutrition & Hunger)",
    "Alliance to End Malnutrition and Hunger Limited (knows as United Against Malnutrition & Hunger)"
   ],
   "sic": [
@@ -53755,6 +54393,58 @@
   ],
   "sic": [
    "41100"
+  ],
+  "status": "active",
+  "type": "ltd"
+ },
+ "14795707": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "17 Silverwood Avenue, Ravenshead, Nottingham, NG15 9BU, England",
+  "ceased": null,
+  "created": "2023-04-12",
+  "found": true,
+  "name": "FORWARD THINKING LTD",
+  "number": "14795707",
+  "officers": [
+   {
+    "name": "FORWARD, Kelly Anne",
+    "role": "director",
+    "since": "2023-04-12"
+   },
+   {
+    "name": "FORWARD, Robbie Stephen",
+    "role": "director",
+    "since": "2023-04-12"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "ownership of shares 25 to 50 percent",
+     "voting rights 25 to 50 percent"
+    ],
+    "kind": "individual",
+    "name": "Ms Kelly Anne Forward",
+    "since": "2023-04-12"
+   },
+   {
+    "control": [
+     "ownership of shares 25 to 50 percent",
+     "voting rights 25 to 50 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "individual",
+    "name": "Mr Robbie Stephen Forward",
+    "since": "2023-04-12"
+   }
+  ],
+  "payers": [
+   "Forward Thinking"
+  ],
+  "sic": [
+   "43210",
+   "43220"
   ],
   "status": "active",
   "type": "ltd"
@@ -56685,6 +57375,45 @@
   "status": "dissolved",
   "type": "private-limited-guarant-nsc"
  },
+ "16664882": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom",
+  "ceased": null,
+  "created": "2025-08-21",
+  "found": true,
+  "name": "HORIZON CENTRE FOR PUBLIC INNOVATION",
+  "number": "16664882",
+  "officers": [
+   {
+    "name": "MAHONE, James",
+    "role": "director",
+    "since": "2025-08-21"
+   }
+  ],
+  "owners": [
+   {
+    "control": [
+     "voting rights 75 to 100 percent",
+     "right to appoint and remove directors"
+    ],
+    "kind": "individual",
+    "name": "Mr James Mahone",
+    "since": "2025-08-21"
+   }
+  ],
+  "payers": [
+   "Horizon Centre for Public Innovation"
+  ],
+  "sic": [
+   "63990",
+   "72200",
+   "85590",
+   "94990"
+  ],
+  "status": "active",
+  "type": "private-limited-guarant-nsc-limited-exemption"
+ },
  "16739548": {
   "_chain": true,
   "_fetched": "2026-11-03",
@@ -57323,6 +58052,24 @@
   "owners": [],
   "payers": [
    "The Twinning Project"
+  ],
+  "sic": [],
+  "status": null,
+  "type": "charitable-incorporated-organisation"
+ },
+ "CE023452": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "",
+  "ceased": null,
+  "created": null,
+  "found": true,
+  "name": "THE NEWCORE FOUNDATION",
+  "number": "CE023452",
+  "officers": [],
+  "owners": [],
+  "payers": [
+   "The Newcore Foundation"
   ],
   "sic": [],
   "status": null,
@@ -61413,6 +62160,24 @@
   "payers": [
    "BBC",
    "British Broadcasting Corporation"
+  ],
+  "sic": [],
+  "status": "active",
+  "type": "royal-charter"
+ },
+ "RC000074": {
+  "_chain": true,
+  "_fetched": "2026-12-08",
+  "address": "",
+  "ceased": null,
+  "created": null,
+  "found": true,
+  "name": "BRITISH STANDARDS INSTITUTION",
+  "number": "RC000074",
+  "officers": [],
+  "owners": [],
+  "payers": [
+   "British Standards Institution"
   ],
   "sic": [],
   "status": "active",

@@ -119,6 +119,10 @@
   "_fetched": "2026-11-12",
   "id": ""
  },
+ "Alliance to End Malnutrition and Hunger Limited (known as United Against Malnutrition & Hunger)": {
+  "_fetched": "2026-12-08",
+  "id": ""
+ },
  "Alliance to End Malnutrition and Hunger Limited (knows as United Against Malnutrition & Hunger)": {
   "_fetched": "2026-11-10",
   "id": ""
@@ -1511,6 +1515,10 @@
   "website": "https://www.itn.co.uk/",
   "wikipedia": "https://en.wikipedia.org/wiki/ITN"
  },
+ "ITN Productions": {
+  "_fetched": "2026-12-08",
+  "id": ""
+ },
  "ITV Studios Limited": {
   "_fetched": "2026-10-28",
   "id": ""
@@ -1627,6 +1635,14 @@
   "website": "http://www.jpmorgan.com",
   "wikipedia": ""
  },
+ "J.P. Morgan": {
+  "_fetched": "2026-12-08",
+  "description": "American financier, banker, and art collector (1837–1913)",
+  "id": "Q54168",
+  "label": "J. P. Morgan",
+  "website": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/J._P._Morgan"
+ },
  "JBC Defence Fund Ltd": {
   "_fetched": "2026-10-28",
   "id": ""
@@ -1715,6 +1731,10 @@
   "_fetched": "2026-10-28",
   "id": ""
  },
+ "LMEC & North Africa UK Limited": {
+  "_fetched": "2026-12-08",
+  "id": ""
+ },
  "LNT Care Developments Group": {
   "_fetched": "2026-10-28",
   "id": ""
@@ -1758,6 +1778,14 @@
   "label": "Lancashire County Council",
   "website": "https://www.lancashire.gov.uk",
   "wikipedia": "https://en.wikipedia.org/wiki/Lancashire_County_Council"
+ },
+ "Latour Capital": {
+  "_fetched": "2026-12-08",
+  "description": "French private equity firm",
+  "id": "Q142212850",
+  "label": "Latour Capital",
+  "website": "https://www.latour-capital.fr/",
+  "wikipedia": ""
  },
  "Lawn Tennis Association": {
   "_fetched": "2026-10-28",
@@ -2231,6 +2259,10 @@
   "_fetched": "2026-10-28",
   "id": ""
  },
+ "Onecross Partners Ltd": {
+  "_fetched": "2026-12-08",
+  "id": ""
+ },
  "Opal Ltd Company": {
   "_fetched": "2026-10-28",
   "id": ""
@@ -2262,6 +2294,10 @@
   "label": "Open Society Foundations",
   "website": "https://opensocietyfoundations.org",
   "wikipedia": "https://en.wikipedia.org/wiki/Open_Society_Foundations"
+ },
+ "Otium Services and Facilities Limited": {
+  "_fetched": "2026-12-08",
+  "id": ""
  },
  "Outwood Grange Academies Trust": {
   "_fetched": "2026-10-28",
@@ -2750,6 +2786,10 @@
   "label": "Sky News",
   "website": "https://news.sky.com",
   "wikipedia": "https://en.wikipedia.org/wiki/Sky_News"
+ },
+ "Sky News Ltd": {
+  "_fetched": "2026-12-08",
+  "id": ""
  },
  "Sky UK Ltd": {
   "_fetched": "2026-10-28",
