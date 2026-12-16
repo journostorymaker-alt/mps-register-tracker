@@ -4680,12 +4680,12 @@
 "seat": "Runnymede and Weybridge"
 },
 "4786": {
-"abbr": "YP",
-"colour": "ff3131",
+"abbr": "Ind",
+"colour": "909090",
 "end": "",
 "house": 1,
 "name": "Zarah Sultana",
-"party": "Your Party",
+"party": "Independent",
 "seat": "Coventry South"
 },
 "4787": {
@@ -7263,12 +7263,12 @@
 "seat": "Wokingham"
 },
 "5208": {
-"abbr": "Ind",
-"colour": "909090",
+"abbr": "Lab",
+"colour": "d50000",
 "end": "",
 "house": 1,
 "name": "Perran Moon",
-"party": "Independent",
+"party": "Labour",
 "seat": "Camborne and Redruth"
 },
 "5209": {
@@ -8577,12 +8577,12 @@
 "seat": "South East Cornwall"
 },
 "5354": {
-"abbr": "Ind",
-"colour": "909090",
+"abbr": "LD",
+"colour": "fc7d0b",
 "end": "",
 "house": 1,
 "name": "Cameron Thomas",
-"party": "Independent",
+"party": "Liberal Democrat",
 "seat": "Tewkesbury"
 },
 "5355": {
